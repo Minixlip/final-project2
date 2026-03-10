@@ -1,0 +1,2 @@
+env_id,seed,timestep,episode_reward,episode_length,success,duration_seconds
+coinrun,7,402,10.0,201,1,1.3654182000027504

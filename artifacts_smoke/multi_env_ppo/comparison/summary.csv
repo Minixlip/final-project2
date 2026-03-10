@@ -1,0 +1,4 @@
+env_id,mean_reward,mean_reward_std,success_rate,success_rate_std,mean_episode_length,reward_variance,convergence_step,convergence_step_std
+coinrun,0.0,0.0,0.0,0.0,1000.0,0.0,402.0,0.0
+doom_corridor,94.95274353027344,0.0,0.0,0.0,49.0,0.0,906.0,0.0
+jumper,0.0,0.0,0.0,0.0,1000.0,0.0,906.0,0.0

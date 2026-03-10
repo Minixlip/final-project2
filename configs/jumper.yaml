@@ -1,0 +1,5 @@
+experiment:
+  total_timesteps: 2000000
+env:
+  id: jumper
+

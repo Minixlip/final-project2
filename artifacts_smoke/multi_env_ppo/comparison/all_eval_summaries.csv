@@ -1,0 +1,4 @@
+env_id,seed,model_path,episodes,mean_reward,std_reward,success_rate,mean_episode_length,reward_variance,convergence_step
+coinrun,7,artifacts_smoke\multi_env_ppo\coinrun\seed_7\best_model.zip,2,0.0,0.0,0.0,1000.0,0.0,402
+doom_corridor,7,artifacts_smoke\multi_env_ppo\doom_corridor\seed_7\best_model.zip,2,94.95274353027344,0.0,0.0,49.0,0.0,906
+jumper,7,artifacts_smoke\multi_env_ppo\jumper\seed_7\best_model.zip,2,0.0,0.0,0.0,1000.0,0.0,906

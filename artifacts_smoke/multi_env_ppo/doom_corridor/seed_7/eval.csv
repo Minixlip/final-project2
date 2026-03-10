@@ -1,0 +1,3 @@
+env_id,seed,episode_index,episode_reward,episode_length,success,duration_seconds
+doom_corridor,7,0,94.95274353027344,49,0,1.7520166000031168
+doom_corridor,7,1,94.95274353027344,49,0,1.6161997000017436

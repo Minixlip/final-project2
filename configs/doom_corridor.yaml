@@ -1,0 +1,5 @@
+experiment:
+  total_timesteps: 1000000
+env:
+  id: doom_corridor
+

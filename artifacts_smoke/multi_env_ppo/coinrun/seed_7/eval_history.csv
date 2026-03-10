@@ -1,0 +1,4 @@
+env_id,seed,timestep,episodes,mean_reward,std_reward,success_rate,mean_episode_length,reward_variance
+coinrun,7,512,2,0.0,0.0,0.0,1000.0,0.0
+coinrun,7,1024,2,0.0,0.0,0.0,1000.0,0.0
+coinrun,7,1024,2,0.0,0.0,0.0,1000.0,0.0

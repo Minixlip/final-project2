@@ -1,0 +1,11 @@
+{
+  "env_id": "doom_corridor",
+  "seed": 7,
+  "timestep": 1024,
+  "episodes": 2,
+  "mean_reward": 298.4950637817383,
+  "std_reward": 203.54232025146484,
+  "success_rate": 0.0,
+  "mean_episode_length": 74.5,
+  "reward_variance": 41429.476133349875
+}

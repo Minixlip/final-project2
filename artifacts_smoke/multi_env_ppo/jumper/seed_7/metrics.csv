@@ -1,0 +1,5 @@
+env_id,seed,timestep,episode_reward,episode_length,success,duration_seconds
+jumper,7,906,10.0,453,1,6.496023800005787
+jumper,7,958,10.0,26,1,0.0716513000006671
+jumper,7,1002,0.0,22,0,0.06616289999510627
+jumper,7,1008,0.0,3,0,0.012368600000627339

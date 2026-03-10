@@ -1,0 +1,35 @@
+experiment:
+  name: multi_env_ppo
+  seeds: [7, 13, 29]
+  total_timesteps: 2000000
+  num_envs: 8
+  frame_stack: 4
+  checkpoint_freq: 100000
+  device: cuda
+env:
+  id: coinrun
+  distribution_mode: easy
+  train_start_level: 0
+  train_num_levels: 200
+  eval_start_level: 1000
+  eval_num_levels: 100
+  resize_shape: [64, 64]
+ppo:
+  learning_rate: 0.0003
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  n_steps: 256
+  batch_size: 256
+  n_epochs: 4
+evaluation:
+  episodes: 50
+  eval_freq: 100000
+  deterministic: true
+  convergence_fraction: 0.8
+  smoothing_window: 20
+output:
+  root_dir: artifacts
+
